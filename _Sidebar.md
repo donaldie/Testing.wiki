@@ -1,7 +1,7 @@
-# Home
+## Home
 
-* [Home](https://github.com/donaldie/Testing/wiki)
+*• [Home](https://github.com/donaldie/Testing/wiki)
 
-# Getting Started
+## Getting Started
 
-* [Installing PHP](https://github.com/donaldie/Testing/wiki)
+** [Installing PHP](https://github.com/donaldie/Testing/wiki)
